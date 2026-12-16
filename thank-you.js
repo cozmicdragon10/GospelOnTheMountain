@@ -29,7 +29,7 @@ function buildThankYouEmail({ name, needName, needDescription, details }) {
     "",
     "If you have any questions or need more information, please contact Samuel Wright Jr.:",
     "Email: worshiponthemountain@outlook.com",
-    "Phone: 931-655-9090",
+    "Phone: 931-261-8205",
     "",
     "He said He can and will move mountains for each one of us. Thank you for helping us shake one for Him!",
     "",
@@ -55,7 +55,7 @@ function buildThankYouEmail({ name, needName, needDescription, details }) {
       <img src="cid:evt2" alt="Worship On The Mountain event poster" style="display:block;max-width:100%;height:auto;margin:20px auto;border:6px solid #ffffff;outline:1px solid #c9a227;">
       <p>If you have any questions or need more information, please contact <strong>Samuel Wright Jr.</strong>:</p>
       <p style="margin:0 0 4px;">Email: <a href="mailto:worshiponthemountain@outlook.com" style="color:#2c4170;">worshiponthemountain@outlook.com</a></p>
-      <p style="margin:0 0 16px;">Phone: <a href="tel:9316559090" style="color:#2c4170;">931-655-9090</a></p>
+      <p style="margin:0 0 16px;">Phone: <a href="tel:9312618205" style="color:#2c4170;">931-261-8205</a></p>
       <p style="font-style:italic;color:#1b2a4a;">He said He can and will move mountains for each one of us. Thank you for helping us shake one for Him!</p>
       <p style="margin-bottom:0;">With gratitude,<br><strong>Worship On The Mountain</strong></p>
     </div>
@@ -92,7 +92,7 @@ function buildDonationThankYouEmail({ name, amountCents, donatedOn }) {
     "",
     "If you have any questions, please contact Samuel Wright Jr.:",
     "Email: worshiponthemountain@outlook.com",
-    "Phone: 931-655-9090",
+    "Phone: 931-261-8205",
     "",
     "He said He can and will move mountains for each one of us. Thank you for helping us shake one for Him!",
     "",
@@ -112,7 +112,7 @@ function buildDonationThankYouEmail({ name, amountCents, donatedOn }) {
       </div>
       <p>If you have any questions, please contact <strong>Samuel Wright Jr.</strong>:</p>
       <p style="margin:0 0 4px;">Email: <a href="mailto:worshiponthemountain@outlook.com" style="color:#2c4170;">worshiponthemountain@outlook.com</a></p>
-      <p style="margin:0 0 16px;">Phone: <a href="tel:9316559090" style="color:#2c4170;">931-655-9090</a></p>
+      <p style="margin:0 0 16px;">Phone: <a href="tel:9312618205" style="color:#2c4170;">931-261-8205</a></p>
       <p style="font-style:italic;color:#1b2a4a;">He said He can and will move mountains for each one of us. Thank you for helping us shake one for Him!</p>
       <p style="margin-bottom:0;">With gratitude,<br><strong>Worship On The Mountain</strong></p>
     </div>
@@ -156,7 +156,7 @@ function buildArtistThankYouEmail({ name, role, services, needs }) {
     "",
     "If you have any questions or need more information, please contact Samuel Wright Jr.:",
     "Email: worshiponthemountain@outlook.com",
-    "Phone: 931-655-9090",
+    "Phone: 931-261-8205",
     "",
     '"Sing unto him a new song; play skilfully with a loud noise." (Psalm 33:3)',
     "",
@@ -193,7 +193,7 @@ function buildArtistThankYouEmail({ name, role, services, needs }) {
       <p style="text-align:center;color:#8a6d0f;margin:0 0 20px;">Psalm 33:3</p>
       <p>If you have any questions or need more information, please contact <strong>Samuel Wright Jr.</strong>:</p>
       <p style="margin:0 0 4px;">Email: <a href="mailto:worshiponthemountain@outlook.com" style="color:#2c4170;">worshiponthemountain@outlook.com</a></p>
-      <p style="margin:0 0 16px;">Phone: <a href="tel:9316559090" style="color:#2c4170;">931-655-9090</a></p>
+      <p style="margin:0 0 16px;">Phone: <a href="tel:9312618205" style="color:#2c4170;">931-261-8205</a></p>
       <p style="font-style:italic;color:#1b2a4a;">He said He can and will move mountains for each one of us. Thank you for helping us shake one for Him!</p>
       <p style="margin-bottom:0;">With gratitude and blessings,<br><strong>Worship On The Mountain</strong></p>
     </div>
@@ -236,7 +236,7 @@ function buildArtistApprovalEmail({ name, role, siteUrl }) {
     "",
     "If you have any questions or need more information, please contact Samuel Wright Jr.:",
     "Email: worshiponthemountain@outlook.com",
-    "Phone: 931-655-9090",
+    "Phone: 931-261-8205",
     "",
     '"Let everything that hath breath praise the LORD. Praise ye the LORD." (Psalm 150:6)',
     "",
@@ -273,7 +273,7 @@ function buildArtistApprovalEmail({ name, role, siteUrl }) {
       <p style="text-align:center;color:#8a6d0f;margin:0 0 20px;">Psalm 150:6</p>
       <p>If you have any questions or need more information, please contact <strong>Samuel Wright Jr.</strong>:</p>
       <p style="margin:0 0 4px;">Email: <a href="mailto:worshiponthemountain@outlook.com" style="color:#2c4170;">worshiponthemountain@outlook.com</a></p>
-      <p style="margin:0 0 16px;">Phone: <a href="tel:9316559090" style="color:#2c4170;">931-655-9090</a></p>
+      <p style="margin:0 0 16px;">Phone: <a href="tel:9312618205" style="color:#2c4170;">931-261-8205</a></p>
       <p style="font-style:italic;color:#1b2a4a;">He said He can and will move mountains for each one of us. Thank you for helping us shake one for Him!</p>
       <p style="margin-bottom:0;">With gratitude and blessings,<br><strong>Worship On The Mountain</strong></p>
     </div>
@@ -342,7 +342,7 @@ function buildLineupEmail({ name, added, performance, siteUrl }) {
     "",
     "If you have any questions or need more information, please contact Samuel Wright Jr.:",
     "Email: worshiponthemountain@outlook.com",
-    "Phone: 931-655-9090",
+    "Phone: 931-261-8205",
     "",
     `"${verse.text}" (${verse.ref})`,
     "",
@@ -385,7 +385,7 @@ function buildLineupEmail({ name, added, performance, siteUrl }) {
       <p style="text-align:center;color:#8a6d0f;margin:0 0 20px;">${verse.ref}</p>
       <p>If you have any questions or need more information, please contact <strong>Samuel Wright Jr.</strong>:</p>
       <p style="margin:0 0 4px;">Email: <a href="mailto:worshiponthemountain@outlook.com" style="color:#2c4170;">worshiponthemountain@outlook.com</a></p>
-      <p style="margin:0 0 16px;">Phone: <a href="tel:9316559090" style="color:#2c4170;">931-655-9090</a></p>
+      <p style="margin:0 0 16px;">Phone: <a href="tel:9312618205" style="color:#2c4170;">931-261-8205</a></p>
       <p style="margin-bottom:0;">With gratitude and blessings,<br><strong>Worship On The Mountain</strong></p>
     </div>
   </body>
@@ -440,7 +440,7 @@ function buildTimeChangeEmail({ name, performance, previousTime, siteUrl }) {
     "",
     "If you have any questions or need more information, please contact Samuel Wright Jr.:",
     "Email: worshiponthemountain@outlook.com",
-    "Phone: 931-655-9090",
+    "Phone: 931-261-8205",
     "",
     '"To every thing there is a season, and a time to every purpose under the heaven." (Ecclesiastes 3:1)',
     "",
@@ -481,7 +481,7 @@ function buildTimeChangeEmail({ name, performance, previousTime, siteUrl }) {
       <p style="text-align:center;color:#8a6d0f;margin:0 0 20px;">Ecclesiastes 3:1</p>
       <p>If you have any questions or need more information, please contact <strong>Samuel Wright Jr.</strong>:</p>
       <p style="margin:0 0 4px;">Email: <a href="mailto:worshiponthemountain@outlook.com" style="color:#2c4170;">worshiponthemountain@outlook.com</a></p>
-      <p style="margin:0 0 16px;">Phone: <a href="tel:9316559090" style="color:#2c4170;">931-655-9090</a></p>
+      <p style="margin:0 0 16px;">Phone: <a href="tel:9312618205" style="color:#2c4170;">931-261-8205</a></p>
       <p style="font-style:italic;color:#1b2a4a;">Thank you for your flexibility and your heart for this event.</p>
       <p style="margin-bottom:0;">With gratitude and blessings,<br><strong>Worship On The Mountain</strong></p>
     </div>
